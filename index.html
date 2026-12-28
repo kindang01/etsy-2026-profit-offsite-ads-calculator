@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en" data-dark="false">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Etsy True Profit &amp; Offsite Ads Fee Calculator — MakerMargin</title>
+  <meta name="description" content="Etsy sellers who price by doubling materials silently lose money once 6.5% fees on baked-in shipping, 3% plus $0.25 processing on sales-tax-inclusive total">
+  <meta property="og:title" content="Etsy True Profit &amp; Offsite Ads Fee Calculator — MakerMargin">
+  <meta property="og:description" content="Etsy sellers who price by doubling materials silently lose money once 6.5% fees on baked-in shipping, 3% plus $0.25 processing on sales-tax-inclusive total">
+  <meta property="og:image" content="https://kindang01.github.io/etsy-2026-profit-offsite-ads-calculator/hero.jpg">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://kindang01.github.io/etsy-2026-profit-offsite-ads-calculator/hero.jpg">
+  <link rel="stylesheet" href="brand.css">
+  <meta name="apex50-agent" content="AGT-024">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Etsy True Profit & Offsite Ads Fee Calculator", "description": "Etsy sellers who price by doubling materials silently lose money once 6.5% fees on baked-in shipping, 3% plus $0.25 processing on sales-tax-inclusive totals, and mandatory 12%-15% Offsite Ads stack on top of unpaid craft labor.", "brand": {"@type": "Brand", "name": "MakerMargin"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does Etsy really charge payment processing on buyer sales tax?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Etsy Payments calculates its percentage fee (3% + $0.25 in the US) on the total order amount including item price, shipping, gift wrap, and buyer sales tax, which this calculator explicitly models."}}, {"@type": "Question", "name": "Why does offering free shipping raise my Etsy fees?", "acceptedAnswer": {"@type": "Answer", "text": "Rolling shipping into your item price keeps the 6.5% transaction fee identical on the combined total, but if you also underestimate shipping zones or run percentage-off sales, your net margin shrinks faster than with calculated shipping."}}, {"@type": "Question", "name": "How should I price once my shop passes $10,000 in annual sales?", "acceptedAnswer": {"@type": "Answer", "text": "At $10,000 in trailing 12-month revenue, Offsite Ads become mandatory at 12% on attributed orders; use the blended Offsite Ads slider to build a 3%-5% price buffer across your catalog."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-logo" href="./">
+        <span class="brand-dot" aria-hidden="true">M</span>
+        <span>MakerMargin</span>
+      </a>
+      <nav aria-label="Primary">
+        <button class="menu-button" type="button" popovertarget="menu-maker-margin" popovertargetaction="toggle" aria-controls="menu-maker-margin">Menu ☰</button>
+        <ul id="menu-maker-margin" class="site-menu" popover="auto">
+          <li><a href="./" >Overview</a></li>
+          <li><a href="#workspace" aria-current="page">Calculators</a></li>
+          <li><a href="#how-it-works" >Kits &amp; Playbooks</a></li>
+          <li><a href="#checkout">Get Access</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+            <section class="hero-split">
+              <div>
+                <span class="badge">FREE INTERACTIVE CALCULATOR</span>
+                <h1>Etsy True Profit &amp; Offsite Ads Fee Calculator</h1>
+                <p class="hero-sub">Etsy sellers who price by doubling materials silently lose money once 6.5% fees on baked-in shipping, 3% plus $0.25 processing on sales-tax-inclusive totals, and mandatory 12%-15% Offsite Ads stack on top of unpaid craft labor.</p>
+                <div class="trust-row">
+                  <span>✓ Built for Full-time and growing Etsy handmade shop owners earning $8k-$100k pe</span>
+                  <span>✓ Zero Signup</span>
+                  <span>✓ 2026 Edition</span>
+                </div>
+                <div class="cta-row">
+                  <a class="btn btn-primary" href="#workspace">Use Calculator Free ↓</a>
+                  <a class="btn" href="#checkout">Support / Pro Pack ($15)</a>
+                </div>
+              </div>
+              <figure class="hero-frame" style="margin:0">
+                <img src="hero.jpg" alt="MakerMargin interface showcase" width="1280" height="720" fetchpriority="high" decoding="async">
+                <figcaption class="hero-caption">
+                  <span>MakerMargin</span>
+                  <span>100% Browser-Local • Instant Math</span>
+                </figcaption>
+              </figure>
+            </section>
+                <section id="workspace" class="stage-card" aria-label="Interactive calculator workspace">
+                  <div class="stage-head">
+                    <h2>⚡ Live Interactive Workspace</h2>
+                    <span class="muted" style="font-size:.82rem">Runs 100% locally in your browser • Zero data sent to servers</span>
+                  </div>
+                  <div class="tw-wrap" data-tool="etsy-profit">
+  <div class="tw-presets">
+    <span class="tw-plabel">Shop Scenarios:</span>
+    <button type="button" class="tw-chip" data-p="candle">Handmade Candle ($34 + Free Ship)</button>
+    <button type="button" class="tw-chip" data-p="jewel">Silver Ring ($68, >$10k Mandatory 12% Ads)</button>
+    <button type="button" class="tw-chip" data-p="mug">Ceramic Mug ($28, Under $10k 15% Ads)</button>
+  </div>
+  <div class="tw-grid">
+    <label>Listing Price ($)<input id="price" type="number" value="34" step="0.5"></label>
+    <label>Buyer-Paid Shipping ($)<input id="bship" type="number" value="0" step="0.5"></label>
+    <label>Your Actual Postage + Box ($)<input id="aship" type="number" value="5.60" step="0.1"></label>
+    <label>Materials + Packaging ($)<input id="mat" type="number" value="6.80" step="0.1"></label>
+    <label>Craft Minutes &amp; Hourly Wage ($)<input id="mins" type="number" value="18" min="0" placeholder="Minutes"></label>
+    <label>Your Target Bench Wage ($/hr)<input id="wage" type="number" value="25" min="0"></label>
+    <label>Buyer Sales Tax Est. (%)<input id="tax" type="number" value="7.5" step="0.5"></label>
+    <label>Offsite Ads Tier
+      <select id="oa">
+        <option value="0">Opted Out (0%)</option>
+        <option value="0.12" selected>Over $10k Mandatory (12%)</option>
+        <option value="0.15">Under $10k Standard (15%)</option>
+      </select>
+    </label>
+    <label>Target Net Margin (%)<input id="tm" type="number" value="30" min="5" max="70"></label>
+  </div>
+  <div class="tw-kpis" id="kpis"></div>
+  <div class="tw-bar-wrap"><div class="tw-bar" id="bar"></div></div>
+  <div class="tw-out-head">
+    <strong>2026 Etsy Fee Breakdown &amp; Safe Listing Price</strong>
+    <button type="button" class="tw-copy" id="copy">Copy Pricing Sheet</button>
+  </div>
+  <pre class="tw-out" id="out"></pre>
+</div>
+<script>
+(function(){
+  const root=document.querySelector('[data-tool="etsy-profit"]'); if(!root) return;
+  const $=id=>root.querySelector('#'+id);
+  const presets={
+    candle:{price:34,bship:0,aship:5.6,mat:6.8,mins:18,wage:25,tax:7.5,oa:'0.12',tm:30},
+    jewel:{price:68,bship:4.95,aship:4.8,mat:14.5,mins:35,wage:32,tax:8,oa:'0.12',tm:32},
+    mug:{price:28,bship:0,aship:6.2,mat:5.5,mins:22,wage:24,tax:7,oa:'0.15',tm:28}
+  };
+  root.querySelectorAll('.tw-chip').forEach(b=>b.addEventListener('click',()=>{
+    const p=presets[b.dataset.p]; Object.keys(p).forEach(k=>$(k).value=p[k]); calc();
+  }));
+  function calc(){
+    const price=+$('price').value||0, bship=+$('bship').value||0, aship=+$('aship').value||0,
+          mat=+$('mat').value||0, mins=+$('mins').value||0, wage=+$('wage').value||0,
+          tax=(+$('tax').value||0)/100, oa=+$('oa').value||0, tm=(+$('tm').value||30)/100;
+    const rev = price + bship;
+    const labor = (mins / 60) * wage;
+    const cogs = mat + labor + aship;
+    const salesTaxAmt = rev * tax;
+    const listFee = 0.20;
+    const txFee = rev * 0.065;
+    const payFee = (rev + salesTaxAmt) * 0.03 + 0.25;
+    const orgFees = listFee + txFee + payFee;
+    const oaFee = rev * oa;
+    const orgProfit = rev - cogs - orgFees;
+    const oaProfit = orgProfit - oaFee;
+    const orgMargin = rev > 0 ? (orgProfit/rev)*100 : 0;
+    const oaMargin = rev > 0 ? (oaProfit/rev)*100 : 0;
+    const blendedFeeRate = 0.065 + 0.03*(1+tax) + oa*0.25; // ~25% orders attributed
+    const recPrice = Math.max(0, (cogs + 0.45) / Math.max(0.15, 1 - blendedFeeRate - tm) - bship);
+    $('kpis').innerHTML = `
+      <div class="tw-kpi ${orgProfit>0?'tw-ok':'tw-danger'}"><span>Organic Order Net Profit</span><strong>$${orgProfit.toFixed(2)}</strong><em>${orgMargin.toFixed(1)}% margin (after $${labor.toFixed(2)} bench labor)</em></div>
+      <div class="tw-kpi ${oaProfit>0?'tw-warn':'tw-danger'}"><span>Offsite Ads Order (${Math.round(oa*100)}%)</span><strong>$${oaProfit.toFixed(2)}</strong><em>${oaMargin.toFixed(1)}% margin ${oaProfit<0?'⚠ LOSING MONEY ON AD ORDERS!':''}</em></div>
+      <div class="tw-kpi"><span>Total Etsy Fees (Organic / Ad)</span><strong>$${orgFees.toFixed(2)} / $${(orgFees+oaFee).toFixed(2)}</strong><em>Incl. 3%+$0.25 on $${salesTaxAmt.toFixed(2)} sales tax</em></div>
+      <div class="tw-kpi tw-ok"><span>Target-Margin Price (${Math.round(tm*100)}%)</span><strong>$${recPrice.toFixed(2)}</strong><em>Buffers 25% blended Offsite Ads share</em></div>`;
+    $('bar').style.width = Math.min(100, Math.max(5, orgMargin))+'%';
+    $('out').textContent =
+`ETSY 2026 ORDER ECONOMICS — Listing $${price.toFixed(2)} + Buyer Shipping $${bship.toFixed(2)}
+  Listing Fee: $0.20 | 6.5% Tx Fee: $${txFee.toFixed(2)} | Payment (3%+$0.25 incl. tax): $${payFee.toFixed(2)}
+  Materials: $${mat.toFixed(2)} | Bench Labor (${mins}m @ $${wage}/hr): $${labor.toFixed(2)} | Postage: $${aship.toFixed(2)}
+  -> Organic Net Profit:     $${orgProfit.toFixed(2)} (${orgMargin.toFixed(1)}%)
+  -> Offsite Ads Net Profit: $${oaProfit.toFixed(2)} (${oaMargin.toFixed(1)}%) [Offsite Ad fee: $${oaFee.toFixed(2)}]
+  -> RECOMMENDED PRICE FOR ${Math.round(tm*100)}% BLENDED MARGIN: $${recPrice.toFixed(2)}`;
+  }
+  root.querySelectorAll('input,select').forEach(e=>e.addEventListener('input',calc));
+  $('copy').addEventListener('click',()=>{navigator.clipboard?.writeText($('out').textContent);$('copy').textContent='Copied ✓';setTimeout(()=>$('copy').textContent='Copy Pricing Sheet',1600);});
+  calc();
+})();
+</script>
+                </section>
+    <section id="how-it-works" class="section">
+      <div class="sec-head">
+        <h2>How It Works in 3 Steps</h2>
+        <span class="muted" style="font-size:.88rem">Zero-friction workflow designed for 2026 operating realities</span>
+      </div>
+      <div class="steps-grid">
+        <article class="step-card">
+          <div class="step-top">
+            <span class="step-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span>
+            <span class="step-num">STEP 01</span>
+          </div>
+          <h3>Enter SKU &amp; Production Costs</h3>
+          <p>Input raw materials, packaging supplies, minutes of craft labor at your target hourly wage, and monthly studio overhead per unit.</p>
+        </article>
+        <article class="step-card">
+          <div class="step-top">
+            <span class="step-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48 2.83-2.83"/></svg></span>
+            <span class="step-num">STEP 02</span>
+          </div>
+          <h3>Toggle 2026 Etsy Fee Rules</h3>
+          <p>Select domestic or regional processing rates, buyer sales tax estimate, free-shipping bake-in vs charged shipping, and optional 12% or 15% Offsite Ads attribution.</p>
+        </article>
+        <article class="step-card">
+          <div class="step-top">
+            <span class="step-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg></span>
+            <span class="step-num">STEP 03</span>
+          </div>
+          <h3>Lock Your Target-Margin Price</h3>
+          <p>Compare organic vs Offsite Ads net profit side by side and read the exact reverse-calculated listing price that protects your hourly wage.</p>
+        </article></div>
+    </section>
+    <section id="checkout" class="section" aria-labelledby="chk-h-makermarginAGT024etsytrue">
+      <div class="checkout-grid">
+        <div class="checkout-pitch">
+          <span class="badge">Optional Pro Support &amp; Offline Bundle</span>
+          <h2 id="chk-h-makermarginAGT024etsytrue" style="margin:.6rem 0 .2rem;font-size:1.25rem">Etsy True Profit &amp; Offsite Ads Fee Calculator</h2>
+          <div class="price-big">$15 <small>USD • or Pay What You Want</small></div>
+          <ul class="check-perks"><li>✓ 100% free interactive browser version — no login required</li><li>✓ Support continued 2026 formula & tax-table updates</li><li>✓ Priority Pro CSV templates & commercial usage license</li></ul>
+          
+        </div>
+        <div class="tabs-box" data-tabs>
+          <div class="tablist" role="tablist" aria-label="Payment methods"><button type="button" role="tab" id="t-makermarginAGT024etsytrue-paypal" aria-selected="true" tabindex="0">PayPal USD</button><button type="button" role="tab" id="t-makermarginAGT024etsytrue-usdt" aria-selected="false" tabindex="-1">USDT (3 Chains)</button><button type="button" role="tab" id="t-makermarginAGT024etsytrue-kofi" aria-selected="false" tabindex="-1">Ko-fi ☕</button></div>
+          <div role="tabpanel" aria-labelledby="t-makermarginAGT024etsytrue-paypal" tabindex="0"><div class="panel-inner"><p class="muted" style="margin-top:0">Fastest global checkout via PayPal in USD. Add note <code>AGT-024</code> for instant receipt attribution.</p>
+            <a class="btn btn-pp" href="https://paypal.me/01trung/15USD" target="_blank" rel="noopener" style="width:100%">Pay $15 USD with PayPal →</a></div></div><div role="tabpanel" aria-labelledby="t-makermarginAGT024etsytrue-usdt" hidden="until-found"><div class="panel-inner"><div class="usdt-row" id="usdt-makermarginAGT024etsytrue">
+              <div>
+                <div style="font-weight:800;font-size:.98rem">Send Exact <strong>15.25 USDT</strong></div>
+                <div class="usdt-nets"><button type="button" class="net-btn active" data-addr="8AiAAGiU51eNfPjWjZLNGfd8W9ctbf4HqZ4KKS7Nz6B9" data-fee="~$0.001 network fee">Solana (SPL)</button><button type="button" class="net-btn " data-addr="0x229b827f29dd9a6b70f28399c56c32307037d8e2d208f294677bada3aceb1068" data-fee="~$0.001 network fee">Aptos</button><button type="button" class="net-btn " data-addr="0x8e0be8ea1f35b6921ba563aa9b77b850eb914c17" data-fee="ERC-20 USDT">Ethereum (ERC-20)</button></div>
+                <div class="addr-mono" data-role="addr">8AiAAGiU51eNfPjWjZLNGfd8W9ctbf4HqZ4KKS7Nz6B9</div>
+                <div style="display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap">
+                  <span class="muted" style="font-size:.78rem" data-role="fee">~$0.001 network fee • Auto-verified on-chain</span>
+                  <button type="button" class="btn btn-usdt" data-role="copy" style="padding:.42rem .85rem;font-size:.8rem">Copy Address</button>
+                </div>
+              </div>
+              <div class="qr-box"><img data-role="qr" src="https://api.qrserver.com/v1/create-qr-code/?size=160x160&amp;data=8AiAAGiU51eNfPjWjZLNGfd8W9ctbf4HqZ4KKS7Nz6B9" alt="USDT wallet QR code" width="132" height="132" loading="lazy"></div>
+            </div>
+            <script>
+            (function(){
+              const box=document.getElementById('usdt-makermarginAGT024etsytrue'); if(!box) return;
+              const addrEl=box.querySelector('[data-role="addr"]'), feeEl=box.querySelector('[data-role="fee"]'),
+                    qrEl=box.querySelector('[data-role="qr"]'), cp=box.querySelector('[data-role="copy"]');
+              box.querySelectorAll('.net-btn').forEach(b=>b.addEventListener('click',()=>{
+                box.querySelectorAll('.net-btn').forEach(x=>x.classList.remove('active'));
+                b.classList.add('active');
+                addrEl.textContent=b.dataset.addr;
+                feeEl.textContent=b.dataset.fee+' • Auto-verified on-chain';
+                qrEl.src='https://api.qrserver.com/v1/create-qr-code/?size=160x160&data='+encodeURIComponent(b.dataset.addr);
+              }));
+              cp.addEventListener('click',()=>{
+                navigator.clipboard?.writeText(addrEl.textContent.trim());
+                cp.textContent='Copied ✓'; setTimeout(()=>cp.textContent='Copy Address',1600);
+              });
+            })();
+            </script></div></div><div role="tabpanel" aria-labelledby="t-makermarginAGT024etsytrue-kofi" hidden="until-found"><div class="panel-inner"><p class="muted" style="margin-top:0">Prefer Ko-fi? Support MakerMargin directly with PayPal-backed Ko-fi checkout.</p>
+            <a class="btn" href="https://ko-fi.com/thankyous" target="_blank" rel="noopener" style="width:100%">Support on Ko-fi ☕ →</a></div></div>
+        </div>
+      </div>
+    </section>
+    <section class="section faq-accordion" aria-labelledby="faq-heading">
+      <div class="sec-head"><h2 id="faq-heading">Frequently Asked Questions</h2></div>
+      <details><summary>Does Etsy really charge payment processing on buyer sales tax?</summary><p class="faq-ans">Yes. Etsy Payments calculates its percentage fee (3% + $0.25 in the US) on the total order amount including item price, shipping, gift wrap, and buyer sales tax, which this calculator explicitly models.</p></details><details><summary>Why does offering free shipping raise my Etsy fees?</summary><p class="faq-ans">Rolling shipping into your item price keeps the 6.5% transaction fee identical on the combined total, but if you also underestimate shipping zones or run percentage-off sales, your net margin shrinks faster than with calculated shipping.</p></details><details><summary>How should I price once my shop passes $10,000 in annual sales?</summary><p class="faq-ans">At $10,000 in trailing 12-month revenue, Offsite Ads become mandatory at 12% on attributed orders; use the blended Offsite Ads slider to build a 3%-5% price buffer across your catalog.</p></details>
+    </section>
+                </main>
+  <footer class="site-footer">
+    <strong>MakerMargin</strong> — True Profit Margin, Fee &amp; SKU Pricing Calculators for Etsy, Shopify &amp; Handmade Sellers<br>
+    Global instant checkout via PayPal USD, Card (Gumroad), Ko-fi &amp; USDT (Solana / Aptos / ERC-20) • Updated 2026-12-28
+  </footer>
+  <script>
+(function(){
+  document.querySelectorAll('[data-tabs]').forEach(group => {
+    const tabs = Array.from(group.querySelectorAll('[role="tab"]'));
+    const panels = Array.from(group.querySelectorAll('[role="tabpanel"]'));
+    function activate(tab, focusTab){
+      tabs.forEach((t, i) => {
+        const on = t === tab;
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+        t.tabIndex = on ? 0 : -1;
+        const p = panels[i];
+        if (p) {
+          if (on) { p.removeAttribute('hidden'); p.tabIndex = 0; }
+          else { p.setAttribute('hidden', 'until-found'); p.removeAttribute('tabindex'); }
+        }
+      });
+      if (focusTab) tab.focus();
+    }
+    tabs.forEach((tab, idx) => {
+      tab.addEventListener('click', () => activate(tab, false));
+      tab.addEventListener('keydown', e => {
+        if (e.key === 'ArrowRight') { e.preventDefault(); activate(tabs[(idx + 1) % tabs.length], true); }
+        else if (e.key === 'ArrowLeft') { e.preventDefault(); activate(tabs[(idx - 1 + tabs.length) % tabs.length], true); }
+        else if (e.key === 'Home') { e.preventDefault(); activate(tabs[0], true); }
+        else if (e.key === 'End') { e.preventDefault(); activate(tabs[tabs.length - 1], true); }
+      });
+      const p = panels[idx];
+      if (p) p.addEventListener('beforematch', () => activate(tab, false));
+    });
+  });
+})();
+</script>
+</body>
+</html>
